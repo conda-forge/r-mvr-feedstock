@@ -3,7 +3,7 @@
 
 package:
   name: r-mvr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e8ada15c6e98e55fdd0785df6a7ef798dd22acde5dff42715725972bd421fff9
 
 build:
-  number: 5
+  number: 6
   rpaths:
     - lib/R/lib/
     - lib/
